@@ -2,7 +2,7 @@
 
 Meme Generator je preprosta aplikacija, ki uporabniku omogoča vnos poljubne fotografije, zgornjega in ali spodnjega napisa, iz katerih aplikacija ustvari meme - besedilo napiše na sliko.
 
-Aplikacija je napisana v Python. Uporablja ogrodje Flask in knjižnico Pillow ter Docker za zagon.
+Aplikacija je napisana v Pythonu. Uporablja ogrodje Flask in knjižnico Pillow ter Docker za zagon.
 
 ## Funkcionalnosti
 
